@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #B0C6CE;
+}
+
+section {
+    background: #B2E4DB;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 10px 20px 10px 30px;
+    margin: 10px auto;
+}
+
+table {
+    background: #86cab0;
+}
+
+#sec_1 {
+    width: 400px;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#sec_2 {
+    width: 30vw;
+
+}
+
+#sec_3 {
+    width: 35vw;
+    outline: darkviolet solid 2px;
+}
+#sec_4 {
+    width: 40vw;
+}
+#sec_5 {
+    width: 40vw;
+}
+#sec_6 {
+    width: 40vw;
+}
+#avatar {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+p {
+    font-size: 1rem;
+    font-family: "Lucida Console", "Courier New", monospace;
+    color: #353535;
+}
+
+li {
+    font-family: "DejaVu Math TeX Gyre", "Courier New", monospace;
+    color: #836f57;
+}
+
+li:hover {
+    background: rgba(163, 160, 124, 0.21);
+}
+
+a:hover {
+    font-size: larger;
+    transition: 200ms;
+}
+
+a {
+    color: #206c26;
+}
+section:hover {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0), 0 3px 15px  rgba(0, 0, 0);
+    opacity: 0.6;
+    background: rgba(167, 253, 242, 0.7);
+    transition: 900ms;
+}
+
+strong {
+    margin-top: 10px;
+    font-family: "Courier New", monospace;
+    color: #bf6060;
+}
+
+h3 {
+    color: #707024;
+}
+
+ol {
+    margin: 10px;
+    border: 2px solid black;
+}
+
+aside {
+    margin-top: 20px;
+    text-align: center;
+}
